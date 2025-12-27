@@ -1,0 +1,10 @@
+Video URL:
+https://aartishriram.github.io/player/?list=https://raw.githubusercontent.com/aartishriram/c4efe62a6eac90b4/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://aartishriram.github.io/player/?list=https://raw.githubusercontent.com/aartishriram/c4efe62a6eac90b4/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs & Songs (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/716ba3c46ac0a45c_eng_0.ass
+  - eng (Closed Captions (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/1f6bdbdaaa98e0d3_eng_1.ass
+  - eng (Crunchyroll (RH)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/87efc3684f2b86bb_eng_2.ass
